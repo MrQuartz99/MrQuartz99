@@ -10,9 +10,9 @@ Third-year CS student in Cairo, better known as **MrQuartz**.
 
 ```mermaid
 flowchart LR
-    A[💬 Describe your bot] --> B[🧠 AI builds it]
-    B --> C[👀 Preview it live]
-    C --> D[🚀 Hosted 24/7]
+    A["&nbsp;&nbsp;💬 Describe your bot&nbsp;&nbsp;"] --> B["&nbsp;&nbsp;🧠 AI builds it&nbsp;&nbsp;"]
+    B --> C["&nbsp;&nbsp;👀 Preview it&nbsp;&nbsp;"]
+    C --> D["&nbsp;&nbsp;🚀 Hosted 24/7&nbsp;&nbsp;"]
 ```
 
 ### 🧰 Code you can read
