@@ -8,12 +8,7 @@ Third-year CS student in Cairo, better known as **MrQuartz**.
 **[VybeBot](https://vybebot.ai)**: describe a Discord, Telegram or Slack bot, and AI agents write it, preview it and host it.
 3,800+ users, one engineer.
 
-```mermaid
-flowchart LR
-    A["&nbsp;&nbsp;💬 Describe your bot&nbsp;&nbsp;"] --> B["&nbsp;&nbsp;🧠 AI builds it&nbsp;&nbsp;"]
-    B --> C["&nbsp;&nbsp;👀 Preview it&nbsp;&nbsp;"]
-    C --> D["&nbsp;&nbsp;🚀 Hosted 24/7&nbsp;&nbsp;"]
-```
+> 💬 Describe your bot → 🧠 AI builds it → 👀 Preview it → 🚀 Hosted 24/7
 
 ### 🧰 Code you can read
 
